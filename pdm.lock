@@ -4,8 +4,8 @@
 [metadata]
 groups = ["default", "dev"]
 strategy = ["inherit_metadata"]
-lock_version = "4.5.0"
-content_hash = "sha256:2184e2335e9d81ea8c91464bb73ddb80a163b67e3359155977c50dfe6ca569fe"
+lock_version = "4.5.1"
+content_hash = "sha256:4c85a7c7215e04e1de71918c250cd88c3fd5aa7d214c22ef4da72294fe0d94fc"
 
 [[metadata.targets]]
 requires_python = "~=3.11"
@@ -886,7 +886,7 @@ files = [
 
 [[package]]
 name = "starrail-damage-cal"
-version = "4.2.0"
+version = "4.6.0"
 requires_python = ">=3.11"
 summary = "For StarRail Role Damage Cal"
 groups = ["default"]
@@ -896,8 +896,8 @@ dependencies = [
     "msgspec<1,>=0.20.0",
 ]
 files = [
-    {file = "starrail_damage_cal-4.2.0-py3-none-any.whl", hash = "sha256:7cb61ad6225b74e53942a7da9bbc6b49df2c1eee1cd18eca5d21ad0c6f78931b"},
-    {file = "starrail_damage_cal-4.2.0.tar.gz", hash = "sha256:334920e3723d9e7d61c1814e9f4f2757e53d7418a6e9dc31c7c54edfb77cfb8c"},
+    {file = "starrail_damage_cal-4.6.0-py3-none-any.whl", hash = "sha256:936b1188fe2e915b5264049103b7df7a349391ee8ef12dad16145e6325ea0c13"},
+    {file = "starrail_damage_cal-4.6.0.tar.gz", hash = "sha256:7f76422f8038762ff7c777097444e2799a1cde982d05305155cf94e95ba15e3d"},
 ]
 
 [[package]]
